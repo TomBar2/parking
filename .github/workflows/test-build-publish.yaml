@@ -1,9 +1,11 @@
 name: publish-image
 
+on:
+  push:
+  branches: [main]
+
 jobs:
-  on:
-    push:
-    branches: [main]
+
 
   test:
     runs-on: ubuntu-latest
